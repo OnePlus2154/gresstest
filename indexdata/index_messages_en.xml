@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="en_project_title"><![CDATA[New Project]]></data>
+
+
+
+  <data name="en_pano9_title"><![CDATA[1 панорама]]></data>
+
+
+  <data name="en_pano11_title"><![CDATA[2 панорама]]></data>
+
+
+  <data name="en_pano13_title"><![CDATA[3 панорама]]></data>
+
+
+  <data name="en_pano15_title"><![CDATA[4 панорама]]></data>
+
+
+  <data name="en_pano17_title"><![CDATA[5 панорама]]></data>
+
+
+  <data name="en_pano33_title"><![CDATA[6 панорама]]></data>
+
+
+  <data name="en_pano40_title"><![CDATA[7 панорама]]></data>
+
+
+  <data name="en_pano42_title"><![CDATA[8 панорама]]></data>
+
+
+  <data name="en_pano44_title"><![CDATA[9 панорама]]></data>
+
+
+  <data name="en_pano46_title"><![CDATA[10 панорама]]></data>
+
+
+  <data name="en_pano48_title"><![CDATA[11 панорама]]></data>
+
+
+  <data name="en_pano50_title"><![CDATA[12 панорама]]></data>
+
+
+  <data name="en_pano52_title"><![CDATA[13 панорама]]></data>
+
+
+  <data name="en_pano54_title"><![CDATA[14 панорама]]></data>
+
+
+  <data name="en_pano56_title"><![CDATA[15 панорама]]></data>
+
+
+  <data name="en_pano58_title"><![CDATA[16 панорама]]></data>
+
+
+  <data name="en_pano60_title"><![CDATA[17 панорама]]></data>
+
+
+  <data name="en_pano62_title"><![CDATA[18 панорама]]></data>
+
+
+  <data name="en_pano64_title"><![CDATA[19 панорама]]></data>
+
+
+  <data name="en_pano66_title"><![CDATA[20 панорама]]></data>
+
+
+  <data name="en_pano68_title"><![CDATA[21 панорама]]></data>
+
+
+
+
+
+
+  <data name="en_controlBar_iprevSceneTip"><![CDATA[Previous panorama]]></data>
+  <data name="en_controlBar_inextSceneTip"><![CDATA[Next panorama]]></data>
+  <data name="en_controlBar_izoomInTip"><![CDATA[Zoom in]]></data>
+  <data name="en_controlBar_izoomOutTip"><![CDATA[Zoom out]]></data>
+  <data name="en_controlBar_imoveLeftTip"><![CDATA[Move left]]></data>
+  <data name="en_controlBar_imoveRightTip"><![CDATA[Move right]]></data>
+  <data name="en_controlBar_imoveUpTip"><![CDATA[Move up]]></data>
+  <data name="en_controlBar_imoveDownTip"><![CDATA[Move down]]></data>
+  <data name="en_controlBar_iopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="en_controlBar_icloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="en_controlBar_iautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="en_controlBar_iautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="en_controlBar_idisplayHelpTip"><![CDATA[Show help screen]]></data>
+  <data name="en_controlBar_ihideHelpTip"><![CDATA[Hide help screen]]></data>
+  <data name="en_controlBar_idisplayControlsTip"><![CDATA[Show controls]]></data>
+  <data name="en_controlBar_ihideControlsTip"><![CDATA[Hide controls]]></data>
+  <data name="en_controlBar_ictrlmodeDragTip"><![CDATA[Change control mode]]></data>
+  <data name="en_controlBar_ictrlmodeMoveTip"><![CDATA[Change control mode]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
